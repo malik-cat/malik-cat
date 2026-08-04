@@ -93,12 +93,12 @@ An **educational Windows antivirus prototype**: Python/PySide6 desktop app (real
 
 <div align="center">
 
-<img src="./profile/stats.svg" width="49%" />
-<img src="./profile/streak.svg" width="49%" />
+<img src="https://github-readme-stats.vercel.app/api?username=malik-cat&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=58A6FF&icon_color=58A6FF" width="49%" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=malik-cat&theme=radical&hide_border=true&background=0d1117&fire=58A6FF&ring=58A6FF&currStreakLabel=58A6FF" width="49%" />
 
 <br/>
 
-<img src="./profile/top-langs.svg" width="40%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=malik-cat&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=58A6FF" width="40%" />
 
 </div>
 
