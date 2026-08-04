@@ -2,6 +2,12 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=560&lines=%F0%9F%91%8B+Hello%2C+I'm+Mohammad+Liaquat+Ali;Android+%26+Desktop+Software+Developer;Building+real-world+tooling+%E2%80%94+one+project+at+a+time" alt="Typing SVG" />
 
+<br/>
+
+[![Open to Work](https://img.shields.io/badge/Open_to_Work-00E676?style=for-the-badge&logo=rocket&logoColor=black)](mailto:liaquat.aali@gmail.com)
+[![GitHub Followers](https://img.shields.io/github/followers/malik-cat?style=for-the-badge&label=Followers&logo=github&logoColor=white&color=58A6FF)](https://github.com/malik-cat)
+[![GitHub Stars](https://img.shields.io/github/stars/malik-cat?style=for-the-badge&label=Total%20Stars&logo=github&logoColor=white&color=22E6A8)](https://github.com/malik-cat?tab=repositories)
+
 </div>
 
 <br/>
@@ -74,16 +80,44 @@ An **educational Windows antivirus prototype**: Python/PySide6 desktop app (real
 
 <div align="center">
 
+**Languages**
+
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=black)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PySide6](https://img.shields.io/badge/PySide6-41CD52?style=for-the-badge&logo=qt&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+
+**Mobile & Frameworks**
+
+![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=black)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![PySide6](https://img.shields.io/badge/PySide6-41CD52?style=for-the-badge&logo=qt&logoColor=white)
+
+**Backend, Cloud & Tools**
+
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=black)
+
+</div>
+
+---
+
+## 🏆 Highlights
+
+<div align="center">
+
+| | |
+|---|---|
+| 🔐 **Security Engineering** | From-scratch C++17 encryption (BCrypt CNG, AES-256-GCM), encrypted quarantine vault, YARA-ready scanning |
+| 📱 **Cross-Platform** | Desktop (Python/PySide6) + Mobile (Flutter) apps that talk securely via Firebase Cloud Messaging |
+| 🧪 **Quality-First** | 55+ unit tests, SLSA provenance on every build, checksum-verified update feeds |
+| 🧰 **Product Thinking** | Full lifecycle: architecture, build tooling (CMake, PyInstaller, Inno Setup), CI workflows |
 
 </div>
 
@@ -104,12 +138,24 @@ An **educational Windows antivirus prototype**: Python/PySide6 desktop app (real
 
 ---
 
+## 📈 Recent GitHub Activity
+
+<div align="center">
+
+[![Malik-cat's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=malik-cat&theme=react-dark)](https://github.com/malik-cat)
+
+</div>
+
+---
+
 ## 🌐 Let's Connect
 
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/malik-cat)
 [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0009-8032-2715)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:liaquat.aali@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-58A6FF?style=for-the-badge&logo=react&logoColor=black)](https://github.com/malik-cat)
 
 <br/>
 
