@@ -132,6 +132,11 @@ An **educational Windows antivirus prototype**: Python/PySide6 desktop app (real
 <b>Pull Shark</b> — Merged pull requests
 *Earned through contributions — including private contributions, shown once "Include private contributions" is enabled on the profile.*
 
+<br/>
+
+<p><sub>More achievements unlock from <b>private contributions</b> — enable <b>Settings → Profile →
+Include private contributions on my profile</b> on GitHub to count them on this overview.</sub></p>
+
 </div>
 
 ---
@@ -140,7 +145,7 @@ An **educational Windows antivirus prototype**: Python/PySide6 desktop app (real
 
 <div align="center">
 
-<img src="https://github-stats-extended.vercel.app/api?username=malik-cat&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=58A6FF&icon_color=58A6FF" width="49%" />
+<img src="https://github-stats-extended.vercel.app/api?username=malik-cat&show_icons=true&count_private=true&include_all_commits=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=58A6FF&icon_color=58A6FF" width="49%" />
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=malik-cat&theme=radical&hide_border=true&background=0d1117&fire=58A6FF&ring=58A6FF&currStreakLabel=58A6FF" width="49%" />
 
 <br/>
