@@ -123,6 +123,19 @@ An **educational Windows antivirus prototype**: Python/PySide6 desktop app (real
 
 ---
 
+## 🏅 GitHub Achievements
+
+<div align="center">
+
+<img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" alt="Pull Shark" width="80" />
+
+<b>Pull Shark</b> — Merged pull requests
+*Earned by opening pull requests that get merged — including the is-a.dev domain registration PRs.*
+
+</div>
+
+---
+
 ## 📊 GitHub Stats
 
 <div align="center">
