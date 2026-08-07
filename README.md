@@ -63,8 +63,7 @@ Real-time **Windows activity monitoring** with remote live view — track apps, 
 ![PySide6](https://img.shields.io/badge/PySide6-41CD52?style=for-the-badge&logo=qt&logoColor=white)
 
 <br/>
-### 🛡️ Nyxwarden — Endpoint Security Platform
-
+### 🛡️ Nyxwarden — Endpoint Security
 A full **Windows antivirus platform**: C++ antivirus engine with a Python/PySide6 desktop app (real-time protection, quarantine vault, web shield) and a Flutter mobile companion for FCM push alarms and remote control.
 
 [![Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/malik-cat/Nyxwarden)
