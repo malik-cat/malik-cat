@@ -64,6 +64,16 @@ Real-time **Windows activity monitoring** with remote live view — track apps, 
 
 <br/>
 
+### 🖐️ GestureDraw — Hand-Gesture Air Canvas
+Real-time **hand-gesture drawing canvas** — draw, erase, and create shapes in the air using webcam hand tracking (MediaPipe + OpenCV).
+
+[![Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/malik-cat/GestureDraw)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-00C7B7?style=for-the-badge)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+
+<br/>
+
 ### 🛡️ Nyxwarden — Endpoint Security
 A full **Windows antivirus platform**: C++ antivirus engine with a Python/PySide6 desktop app (real-time protection, quarantine vault, web shield) and a Flutter mobile companion for FCM push alarms and remote control.
 
