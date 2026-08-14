@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="media/logo-full-lockup.png" alt="Company Logo" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=560&lines=%F0%9F%91%8B+Hello%2C+I'm+Mohammad+Liaquat+Ali;Android+%26+Desktop+Software+Developer;Building+real-world+tooling+%E2%80%94+one+project+at+a+time" alt="Typing SVG" />
 
