@@ -134,24 +134,6 @@ A full **Windows antivirus platform**: C++ antivirus engine with a Python/PySide
 
 ---
 
-## 🏅 GitHub Achievements
-
-<div align="center">
-
-<img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" alt="Pull Shark" width="80" />
-
-<b>Pull Shark</b> — Merged pull requests
-*Earned through contributions — including private contributions, shown once "Include private contributions" is enabled on the profile.*
-
-<br/>
-
-<p><sub>More achievements unlock from <b>private contributions</b> — enable <b>Settings → Profile →
-Include private contributions on my profile</b> on GitHub to count them on this overview.</sub></p>
-
-</div>
-
----
-
 ## 📊 GitHub Stats
 
 <div align="center">
